@@ -1,0 +1,8 @@
+read -p "enter the first file:" file1
+read -p "enter the second file:" file2
+if cmp -s "$file1""$file2";then
+echo "the file are identical.Deletibg $file2..."
+rm "$file2"
+else
+echo "the file are different."
+fi
